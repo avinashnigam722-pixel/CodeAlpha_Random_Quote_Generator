@@ -1,0 +1,96 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.quote-box {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#quote {
+    font-size: 23px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#author {
+    color: #764ba2;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 13px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #512d7c;
+    transform: translateY(-2px);
+}
+
+#message {
+    margin-top: 15px;
+    color: green;
+    font-size: 14px;
+}
+
+footer {
+    color: white;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    #quote {
+        font-size: 19px;
+    }
+}
